@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: jupyterhub-monitor-config
+  namespace: jupyterhub-monitor
+  labels:
+    app.kubernetes.io/name: jupyterhub-monitor
+data:
+  # JupyterHub URL - update this to your JupyterHub instance
+  JUPYTERHUB_URL: "https://jupyterhub.example.com"
+
